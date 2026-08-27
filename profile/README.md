@@ -1,6 +1,8 @@
+<img src="https://raw.githubusercontent.com/zibudi/.github/master/logo.png" width="72" alt="zibudi">
+
 # zibudi
 
-A Linux distro described in Zig.
+Zig Build Distro — a Linux distro described in Zig.
 
 Your OS is a `build.zig`. The installer boots as PID 1, picks a disk, joins wifi,
 and takes the rest as a git URL.
