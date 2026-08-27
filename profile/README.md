@@ -1,4 +1,9 @@
-<img src="https://raw.githubusercontent.com/zibudi/.github/master/banner.png" width="440" alt="zibudi — Zig Build Distro">
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/zibudi/.github/master/banner-dark.png">
+    <img src="https://raw.githubusercontent.com/zibudi/.github/master/banner-light.png" width="440" alt="zibudi — Zig Build Distro">
+  </picture>
+</p>
 
 A Linux distro described in Zig.
 
