@@ -14,8 +14,8 @@ it in case. No READMEs, no generated documentation, no comments in code. The cod
 should be elegant and self describing.
 
 What does not belong gets its own repo instead of an apology in a comment. The
-installer stays small because the Alpine download lives in `zibudi/linux`,
-which is free to be ugly behind a clean surface.
+installer stays small because the kernel build lives in `zibudi/linux`, which
+is free to be ugly behind a clean surface.
 
 ### 2. From source, pinned, verified
 
